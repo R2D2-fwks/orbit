@@ -707,7 +707,25 @@ def register_agents():
         description="Agent with access to external MCP tools including GitHub, web fetch, file operations, and more."
     )
 ```
+## MCP config in Vscode 
+```
+{
+  "servers": {
+    "orbit": {
+      "command": "conda",
+      "args": ["run", "-n", "actorenv", "--no-capture-output", "python", "-u", "start_mcp_server.py"],
+      "cwd": "path/to/orbit,
+      "env": {
+        "PAT_TOKEN": "PAT_TOKEN",
+        "PYTHONUNBUFFERED": "1",
+		"DEFAULT_TIMEOUT": "300",
+		"IS_LOCAL":"True"
+      }
+    }
+  }
+}
 
+```
 ---
 
 ## Next Steps
