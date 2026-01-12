@@ -1,0 +1,14 @@
+# Ignore the .git directory and its contents
+.git
+# Ignore build artifacts and log files
+dist/
+target/
+*.log
+# Ignore dependency directories for common languages
+__pycache__/
+# Exclude sensitive environment files
+.env
+# Example of an exception: ignore all markdown files but include README.md
+*.md
+!README.md
+.env
